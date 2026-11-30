@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Ultra-Soft Bristle Toothbrush (2) — 2 pcs">
+  <defs>
+    <radialGradient id="stageBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FDF2F8"/>
+    </radialGradient>
+    <linearGradient id="packBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAE8FF"/>
+    </linearGradient>
+    <linearGradient id="packAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C026D3"/>
+      <stop offset="100%" stop-color="#701A75"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#stageBg)"/>
+  <ellipse cx="200" cy="336" rx="108" ry="15" fill="#701A75" opacity="0.14"/>
+  <path d="M144 82 L256 82 L236 286 L164 286 Z" fill="url(#packBody)" stroke="#701A75" stroke-width="3" stroke-linejoin="round"/><rect x="174" y="286" width="52" height="36" rx="6" fill="#701A75"/><rect x="160" y="128" width="80" height="118" rx="10" fill="#FFFFFF" stroke="#701A75" stroke-width="1.5" opacity="0.96"/><rect x="160" y="128" width="80" height="18" rx="4" fill="#701A75"/><text x="200" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="800" fill="#FFFFFF" letter-spacing="0.8">VEDA CARE</text><circle cx="200" cy="168" r="14" fill="#FAE8FF"/><circle cx="200" cy="168" r="6" fill="#C026D3"/><text x="200" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#18201B">Ultra-Soft Bristle</text>
+</svg>

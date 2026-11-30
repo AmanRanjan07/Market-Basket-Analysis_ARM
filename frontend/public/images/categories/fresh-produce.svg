@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Fresh Produce">
+  <defs>
+    <radialGradient id="stageBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2FCF4"/>
+    </radialGradient>
+    <linearGradient id="packBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCFCE7"/>
+    </linearGradient>
+    <linearGradient id="packAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16A34A"/>
+      <stop offset="100%" stop-color="#14532D"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#stageBg)"/>
+  <ellipse cx="200" cy="336" rx="108" ry="15" fill="#14532D" opacity="0.16"/>
+  <circle cx="176" cy="216" r="64" fill="#DC2626" stroke="#7F1D1D" stroke-width="3"/><circle cx="228" cy="222" r="56" fill="#EF4444" stroke="#7F1D1D" stroke-width="3"/><path d="M180 154 Q202 124 224 134 Q202 162 180 154 Z" fill="#16A34A"/>
+</svg>

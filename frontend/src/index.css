@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bq-forest: #10271F;
+  --bq-forest-interactive: #1B4D3E;
+  --bq-lime: #A3E635;
+  --bq-ivory: #FAFAF5;
+  --bq-cream: #F4F2EA;
+  --bq-charcoal: #18201B;
+  --bq-muted: #525E57;
+  --bq-surface: #FFFFFF;
+  --bq-border: #E5E7E3;
+  --bq-success: #15803D;
+  --bq-warning: #B45309;
+  --bq-error: #B91C1C;
+  --bq-focus: #1F5E4B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    background-color: var(--bq-ivory);
+    color: var(--bq-charcoal);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--bq-focus);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes bqFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .bq-fade-up {
+    animation: bqFadeUp 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F2EA;
+}
+::-webkit-scrollbar-thumb {
+  background: #C5CEC9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #97A49D;
+}

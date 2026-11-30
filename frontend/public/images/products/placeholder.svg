@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="BasketIQ Product">
+  <rect width="400" height="400" fill="#FAFAF5"/>
+  <rect x="110" y="100" width="180" height="190" rx="18" fill="#FFFFFF" stroke="#10271F" stroke-width="5"/>
+  <circle cx="200" cy="195" r="32" fill="#A3E635"/>
+  <text x="200" y="346" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#10271F">BasketIQ Retail Item</text>
+</svg>

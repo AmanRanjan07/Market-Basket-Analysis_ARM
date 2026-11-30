@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Activated Charcoal Toothpaste — 100 g">
+  <defs>
+    <radialGradient id="stageBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F3F4F6"/>
+    </radialGradient>
+    <linearGradient id="packBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E5E7EB"/>
+    </linearGradient>
+    <linearGradient id="packAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#stageBg)"/>
+  <ellipse cx="200" cy="336" rx="108" ry="15" fill="#111827" opacity="0.14"/>
+  <path d="M144 82 L256 82 L236 286 L164 286 Z" fill="url(#packBody)" stroke="#111827" stroke-width="3" stroke-linejoin="round"/><rect x="174" y="286" width="52" height="36" rx="6" fill="#111827"/><rect x="160" y="128" width="80" height="118" rx="10" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" opacity="0.96"/><rect x="160" y="128" width="80" height="18" rx="4" fill="#111827"/><text x="200" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="800" fill="#FFFFFF" letter-spacing="0.8">VEDA CARE</text><circle cx="200" cy="168" r="14" fill="#E5E7EB"/><circle cx="200" cy="168" r="6" fill="#374151"/><text x="200" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#18201B">Activated Charcoal</text>
+</svg>

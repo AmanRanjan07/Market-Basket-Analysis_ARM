@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Creamy Unsweetened Peanut Butter — 340 g">
+  <defs>
+    <radialGradient id="stageBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FBF7F0"/>
+    </radialGradient>
+    <linearGradient id="packBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F3E8FF"/>
+    </linearGradient>
+    <linearGradient id="packAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#stageBg)"/>
+  <ellipse cx="200" cy="336" rx="108" ry="15" fill="#5B21B6" opacity="0.14"/>
+  <rect x="144" y="80" width="112" height="30" rx="8" fill="#D97706" stroke="#5B21B6" stroke-width="2.5"/><rect x="126" y="110" width="148" height="218" rx="28" fill="url(#packBody)" stroke="#5B21B6" stroke-width="3"/><rect x="140" y="146" width="120" height="136" rx="10" fill="#FFFFFF" stroke="#5B21B6" stroke-width="1.5" opacity="0.96"/><rect x="140" y="146" width="120" height="18" rx="4" fill="#5B21B6"/><text x="200" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="800" fill="#FFFFFF" letter-spacing="0.8">BASKETIQ SELEC</text><circle cx="200" cy="186" r="14" fill="#F3E8FF"/><circle cx="200" cy="186" r="6" fill="#D97706"/><text x="200" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#18201B">Creamy Unsweetened</text>
+</svg>

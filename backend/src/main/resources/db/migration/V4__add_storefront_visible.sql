@@ -1,0 +1,1 @@
+ALTER TABLE products ADD COLUMN storefront_visible BOOLEAN NOT NULL DEFAULT TRUE;

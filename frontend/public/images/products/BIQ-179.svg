@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Everyday Table Potatoes — 1 kg">
+  <defs>
+    <radialGradient id="stageBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAF5EF"/>
+    </radialGradient>
+    <linearGradient id="packBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="packAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#stageBg)"/>
+  <ellipse cx="200" cy="336" rx="108" ry="15" fill="#78350F" opacity="0.14"/>
+  <ellipse cx="178" cy="224" rx="68" ry="48" fill="#C29B61" stroke="#78502A" stroke-width="3"/><ellipse cx="232" cy="232" rx="52" ry="38" fill="#D4B07A" stroke="#78502A" stroke-width="3"/>
+</svg>

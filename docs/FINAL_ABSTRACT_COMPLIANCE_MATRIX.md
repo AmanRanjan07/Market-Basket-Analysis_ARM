@@ -1,0 +1,16 @@
+# BasketIQ — Final Abstract Compliance Matrix
+
+**Institution:** KL University | **Department:** CSE-1 | **Batch:** 95 | **Use-Case ID:** DSCI-07  
+**Guide:** Dr. Burra Lakshmi Ramani  
+**Project Title:** Market-Basket Analysis and Association-Rule Mining (`BasketIQ — Smarter baskets. Better decisions.`)  
+**Evaluation Date:** 2026-11-28
+
+| Abstract Requirement | Implementation Artifact(s) | Runtime / Test Evidence | Status |
+| :--- | :--- | :--- | :--- |
+| **Transaction data preprocessing** (missing, duplicate, cancelled, invalid) | [preprocessing.py](file:///c:/Users/91799/Desktop/mba1/ai-service/pipeline/preprocessing.py), [research_lab.py](file:///c:/Users/91799/Desktop/mba1/ai-service/research_lab.py) | `105 passed` (`pytest`), Stage B `classroom_demo` `30 -> 27` rows verified in browser | **Verified** |
+| **Customer buying behavior, segmentation & preference analysis** | [rfm.py](file:///c:/Users/91799/Desktop/mba1/ai-service/intelligence/rfm.py), [clustering.py](file:///c:/Users/91799/Desktop/mba1/ai-service/intelligence/clustering.py), [DemoService.java](file:///c:/Users/91799/Desktop/mba1/backend/src/main/java/com/smartgrocery/demo/DemoService.java) | 954 training shoppers (`k=2` Silhouette `0.3235`, Seed ARI `1.00`), live `app_user:<id>` & `DEMO_*` personalization verified | **Verified** |
+| **Time-based purchasing patterns** | [temporal.py](file:///c:/Users/91799/Desktop/mba1/ai-service/intelligence/temporal.py), [TemporalIntelligenceTab.jsx](file:///c:/Users/91799/Desktop/mba1/frontend/src/components/analytics/TemporalIntelligenceTab.jsx) | `Asia/Kolkata` period & weekday/weekend lift computed; `period:MORNING` vs `period:EVENING` compared live | **Verified** |
+| **Frequent itemset & association rule mining (FP-Growth & ECLAT)** | [fp_growth.py](file:///c:/Users/91799/Desktop/mba1/ai-service/mining/fp_growth.py), [eclat.py](file:///c:/Users/91799/Desktop/mba1/ai-service/mining/eclat.py), [association_rules.py](file:///c:/Users/91799/Desktop/mba1/ai-service/mining/association_rules.py) | 100% itemset & rule parity verified across Dataset A/B/C and live `classroom_demo` (`15` itemsets, `15` rules) | **Verified** |
+| **Enhanced multi-criteria recommendation ranking (BVS)** | [scoring.py](file:///c:/Users/91799/Desktop/mba1/ai-service/enhanced_mba/scoring.py), [BvsLaboratoryTab.jsx](file:///c:/Users/91799/Desktop/mba1/frontend/src/components/analytics/BvsLaboratoryTab.jsx) | `BVS = 0.30A + 0.25R + 0.15P + 0.10S + 0.10N + 0.10T` independently recomputed (`58.25/100`) & verified with missing-signal renormalization | **Verified** |
+| **Interactive storefront & payment-free demonstration** | [CartDrawer.jsx](file:///c:/Users/91799/Desktop/mba1/frontend/src/components/CartDrawer.jsx), [DemoController.java](file:///c:/Users/91799/Desktop/mba1/backend/src/main/java/com/smartgrocery/demo/DemoController.java) | 80-product storefront, 5-tab basket MBA, Analyst Mode, isolated `DEMO-TX` simulation (`73` Java tests + browser E2E) | **Verified** |
+| **Persistent local MySQL `basketiq_dev` runtime verification** | [application.yml](file:///c:/Users/91799/Desktop/mba1/backend/src/main/resources/application.yml) | H2 local & test profiles verified; `MYSQL94` (`3306`) setup instructions provided; private owner DB credentials deferred | **Deferred (Owner DB)** |

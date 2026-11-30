@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Sweet Corn Vegetable Soup Mix — 50 g">
+  <defs>
+    <radialGradient id="stageBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FEF2F2"/>
+    </radialGradient>
+    <linearGradient id="packBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FEE2E2"/>
+    </linearGradient>
+    <linearGradient id="packAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#stageBg)"/>
+  <ellipse cx="200" cy="336" rx="108" ry="15" fill="#7F1D1D" opacity="0.14"/>
+  <rect x="122" y="88" width="156" height="238" rx="14" fill="url(#packBody)" stroke="#7F1D1D" stroke-width="3"/><rect x="122" y="88" width="156" height="26" rx="8" fill="#7F1D1D"/><rect x="136" y="140" width="128" height="144" rx="10" fill="#FFFFFF" stroke="#7F1D1D" stroke-width="1.5" opacity="0.96"/><rect x="136" y="140" width="128" height="18" rx="4" fill="#7F1D1D"/><text x="200" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="800" fill="#FFFFFF" letter-spacing="0.8">QUICKBITE</text><circle cx="200" cy="180" r="14" fill="#FEE2E2"/><circle cx="200" cy="180" r="6" fill="#DC2626"/><text x="200" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#18201B">Sweet Corn Vegetab</text>
+</svg>
